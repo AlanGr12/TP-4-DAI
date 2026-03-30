@@ -17,7 +17,7 @@ function fechaAct(){
     return fecha
 }
 
-// falta juntar en un string las dos funciones y enviarlas
+
 
 export {horaActual,fechaAct}
 

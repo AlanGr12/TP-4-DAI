@@ -14,9 +14,12 @@ app.get('/', (req, res) => {
 })
 
 app.get('/fecha-completa', (req, res) => {  
-    res.send(fechaAct(), ', ',horaActual())              
+    res.send(`${fechaAct()}, ${horaActual()}`)              
 })
 
-app.listen(3000, () => {     
-    console.log('Servidor corriendo')
+app.use((req, res) => {
+    res.status(404).send('No se encontro lo que estas buscando')
 })
+
+
+export default app
