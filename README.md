@@ -3,8 +3,10 @@ Servidor Express con Node.js
 Servidor HTTP construido con Node.js y Express que expone rutas para consultar la hora y fecha actual.
 
 Rutas disponibles
-MétodoRutaDescripciónGET/Mensaje de bienvenidaGET/horaDevuelve la hora actual en formato HH:mm:ssGET/fecha-completaDevuelve la fecha y hora completa en español
-Las rutas inexistentes devuelven un error 404 personalizado con el mensaje "No se encontro lo que estas buscando".
+http://localhost:3000/ devuelve un mensaje de bienvenida
+http://localhost:3000/hora devuelve la hora actual
+http://localhost:3000/fecha-completa devuelve el dia y la hora actual
+Las rutas inexistentes devuelven un error 404 "No se encontro lo que estas buscando".
 
 Funcionalidades
 Hora actual
